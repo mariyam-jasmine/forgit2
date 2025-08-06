@@ -1,0 +1,47 @@
+body {
+    background: linear-gradient(to right, #ffd1dc, #c8e7f0);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    padding: 50px;
+  }
+  
+  .container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  h1 {
+    color: #ff69b4;
+  }
+  
+  .compliment-box {
+    font-size: 1.4em;
+    color: #333;
+    background-color: #fef6ff;
+    border: 2px dashed #dcb0f3;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    min-height: 80px;
+  }
+  
+  button {
+    font-size: 1em;
+    padding: 10px 20px;
+    background-color: #ffb6c1;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+  }
+  
